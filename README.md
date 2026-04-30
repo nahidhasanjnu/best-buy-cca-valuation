@@ -19,30 +19,30 @@ Valuation Methodology:
 
 The valuation was performed using key market multiples including:
 
-EV/Revenue
-EV/EBITDA
+EV/Revenue,
+EV/EBITDA,
 Price-to-Earnings (P/E)
 
 Financial Metrics Used:
-Share Price
-Shares Outstanding
-Equity Value
-Net Debt
-Enterprise Value
-Revenue
-EBITDA
-Net Income
-EPS
+Share Price,
+Shares Outstanding,
+Equity Value,
+Net Debt,
+Enterprise Value,
+Revenue,
+EBITDA,
+Net Income,
+EPS,
 
 The model estimates:
-Implied Enterprise Value
-Implied Equity Value
+Implied Enterprise Value,
+Implied Equity Value,
 Implied Share Price of Best Buy Co. Inc.
 
 Tools Used:
-Microsoft Excel
-Financial Modeling
-Comparable Company Analysis (CCA)
+Microsoft Excel,
+Financial Modeling,
+Comparable Company Analysis (CCA),
 Equity Valuation Techniques
 
 
