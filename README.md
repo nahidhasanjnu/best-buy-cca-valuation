@@ -6,6 +6,7 @@ Project Objective:
 The objective of this project is to estimate the implied valuation of Best Buy Co. Inc. using trading multiples derived from comparable publicly traded retail companies.
 
 Comparable Companies Included:
+
 Target Corporation
 The Home Depot, Inc.
 Walmart Inc.
@@ -34,17 +35,17 @@ Net Income
 EPS
 
 The model estimates:
-
 Implied Enterprise Value
 Implied Equity Value
 Implied Share Price of Best Buy Co. Inc.
-Tools Used
+
+Tools Used:
 Microsoft Excel
 Financial Modeling
 Comparable Company Analysis (CCA)
 Equity Valuation Techniques
-Learning Outcomes
 
 
 Author
+
 Md. Nahid Hasan
