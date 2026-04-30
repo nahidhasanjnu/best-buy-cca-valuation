@@ -21,7 +21,8 @@ The valuation was performed using key market multiples including:
 EV/Revenue
 EV/EBITDA
 Price-to-Earnings (P/E)
-Financial Metrics Used
+
+Financial Metrics Used:
 Share Price
 Shares Outstanding
 Equity Value
@@ -31,8 +32,6 @@ Revenue
 EBITDA
 Net Income
 EPS
-
-Key Outputs
 
 The model estimates:
 
